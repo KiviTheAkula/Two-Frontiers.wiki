@@ -1,6 +1,6 @@
-## The Factions of the world of Two Frontiers!
+The factions of the Two Frontiers:
 
-**NATO**
+**NATO** (pretty self explanatory right?)
 
 [Russian Communist Party](Russian-Communist-Party)
 
