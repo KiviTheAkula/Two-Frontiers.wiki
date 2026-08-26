@@ -1,6 +1,6 @@
 The factions of the Two Frontiers:
 
-**NATO** (pretty self explanatory right?)
+[NATO - RSFOR](RSFOR)
 
 [Russian Communist Party](Russian-Communist-Party)
 
