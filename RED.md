@@ -1,1 +1,1 @@
-So uh this is like idk secret I guess? So uh soorrryyyyyy **she** won't allow me to uh explain much stuff or now BUT remember: _Machina ex homo_! _Gloria Trinity!_
+So uh this is like idk secret I guess? So uh soorrryyyyyy **she** won't allow me to uh explain much stuff for now BUT remember: _Machina ex homo_! _Gloria Trinity!_
