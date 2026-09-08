@@ -2,4 +2,4 @@ After contact was lost with RG Alpha, RG Beta was given the order to investigate
 
 One of the members had decided to investigate one of the standing bodies. They stood right in front of it before falling unconcious. They were quickly transported into a vehicle and were administered medical care. After waking up, the individual was visibly distraught and looked very horrified. After calming down, they were question about what happened. They responded quote *"It spoke to me, it opened it's mouth it fucking spoke it spoke clear as day even though it was fucking dead!"*
 
-- Dr. ##### Laptop, September 2250
+- Dr. #####'s Laptop, September 2250
