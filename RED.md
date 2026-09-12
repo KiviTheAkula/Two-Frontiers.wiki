@@ -1,1 +1,3 @@
-So uh this is like idk secret I guess? So uh soorrryyyyyy **she** won't allow me to uh explain much stuff for now BUT remember: _Machina ex homo_! _Gloria Trinity!_
+_Machina ex homo_! _Gloria Trinity!_   
+
+The Project RED#52 (Robotic Experimentation Department #52) started in 2477 with the main goal of producing a humanoid robot under a smaller budget than for example Project [RED#28](RED#28)
