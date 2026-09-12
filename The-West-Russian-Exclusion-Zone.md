@@ -1,1 +1,1 @@
-The irradiated area between Slovakia, Poland and Siberia/RSF. It is dangerous and illegal to enter the Exclusion zone especially after the NATO and RSF Clean-up operations and construction of the [Walls](Wall-system)
+The irradiated area between Slovakia, Poland and Siberia/RSF. It is dangerous and illegal to enter the Exclusion zone especially after the NATO and RSF Clean-up operations and construction of the [Walls](The-Wall-System).
