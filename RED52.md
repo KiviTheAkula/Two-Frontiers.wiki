@@ -1,3 +1,3 @@
 _Machina ex homo_! _Gloria Trinity!_   
 
-The _Project RED#52_ (Robotic Experimentation Department #52) _"Girl js wtf we doing atp..."_ officially started in 2477 with the main goal of producing a humanoid robot under a much smaller budget than for example Project [RED#28](RED28), this caused many innovations and caused many problems as for example -RED#52* doesn't include a tracking chip making it much harder to find if it escaped containment as proven later.
+The **Project RED#52** (Robotic Experimentation Department #52) **"Girl js wtf we doing atp..."** officially started in *2477* with the main goal of producing a humanoid robot under a much smaller budget than for example **Project [RED#28](RED28)**, this caused many innovations and caused many problems as for example **RED#52** *doesn't* include a tracking chip making it much harder to find if it escaped containment as *proven later*.
