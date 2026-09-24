@@ -1,0 +1,1 @@
+**The Red Army** is a communist terrorist organization that is responsible for attacks on [RSFOR](RSFOR) and [RSSFD](RSSFD) bases.
