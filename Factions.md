@@ -5,7 +5,7 @@ The factions of the Two Frontiers:
 
 [NATO - RSFOR](RSFOR)
 
-[Russian Communist Party of V.I. Lenin ](Russian-Communist-Party-of-V.I.-Lenin)
+[Russian Bolshevik Party of V.I. Lenin ](Russian-Bolshevik-Party-of-V.I.-Lenin)
 
 [The Red Army](Red-Army)
 
